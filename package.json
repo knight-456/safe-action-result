@@ -1,8 +1,17 @@
 {
   "name": "safe-action-result",
   "version": "1.0.0",
-  "description": "Tiny, zero-dependency, framework-agnostic result/error envelope (ok/err) with built-in mappers for Zod, Prisma, and PostgreSQL/Drizzle error codes, plus Next.js Server Actions and React Hook Form helpers.",
+  "description": "Zero-dependency, framework-agnostic result envelope (ok/err) with Zod, Prisma, and PostgreSQL/Drizzle error mappers, plus Next.js Server Action and React Hook Form helpers.",
   "license": "MIT",
+  "author": "knight-456",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/knight-456/safe-action-result.git"
+  },
+  "homepage": "https://github.com/knight-456/safe-action-result#readme",
+  "bugs": {
+    "url": "https://github.com/knight-456/safe-action-result/issues"
+  },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
