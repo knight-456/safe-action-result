@@ -1,6 +1,6 @@
 {
   "name": "safe-action-result",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency, framework-agnostic result envelope (ok/err) with Zod, Prisma, and PostgreSQL/Drizzle error mappers, plus Next.js Server Action and React Hook Form helpers.",
   "license": "MIT",
   "author": "knight-456",
